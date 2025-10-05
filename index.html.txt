@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ইসরাফিল — ক্রিয়েটিভ ডিজাইনার ও ভিডিও এডিটর</title>
+  <meta name="description" content="ইসরাফিল: লোগো ডিজাইন, থাম্বনেইল, শর্টস ভিডিও এডিটিং, 3D লোগো — দ্রুত ও প্রিমিয়াম সার্ভিস।"/>
+  <meta property="og:title" content="ইসরাফিল — ক্রিয়েটিভ ডিজাইনার ও ভিডিও এডিটর"/>
+  <meta property="og:description" content="Fiverr/YouTube/WhatsApp-এর মাধ্যমে অর্ডার করুন।"/>
+  <meta property="og:type" content="website"/>
+  <meta name="theme-color" content="#0ea5e9"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --accent: #0ea5e9; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Hind Siliguri", system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans Bengali", sans-serif; }
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,0.6); }
+    .dark .glass { background: rgba(17,24,39,0.6); }
+    .container { max-width: 1120px; }
+  </style>
+</head>
+<body class="bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 border-b border-gray-100/70 dark:border-gray-800/70 bg-white/70 dark:bg-gray-900/70 glass">
+    <nav class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-sky-500 to-cyan-400 grid place-items-center shadow-md">
+          <span class="text-white font-bold">I</span>
+        </div>
+        <span class="font-semibold">Israfil — Creative</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#services" class="hover:text-sky-600">সার্ভিস</a>
+        <a href="#portfolio" class="hover:text-sky-600">পোর্টফোলিও</a>
+        <a href="#pricing" class="hover:text-sky-600">প্রাইসিং</a>
+        <a href="#contact" class="hover:text-sky-600">কন্টাক্ট</a>
+        <button id="themeToggle" class="px-3 py-1.5 rounded-xl border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800">🌙/☀</button>
+        <a href="#contact" class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-600 text-white shadow">অর্ডার দিন</a>
+      </div>
+      <button id="menuBtn" class="md:hidden p-2 rounded-xl border border-gray-200 dark:border-gray-700">☰</button>
+    </nav>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-gray-100 dark:border-gray-800">
+      <div class="px-4 py-3 flex flex-col gap-3 text-sm">
+        <a href="#services" class="hover:text-sky-600">সার্ভিস</a>
+        <a href="#portfolio" class="hover:text-sky-600">পোর্টফোলিও</a>
+        <a href="#pricing" class="hover:text-sky-600">প্রাইসিং</a>
+        <a href="#contact" class="hover:text-sky-600">কন্টাক্ট</a>
+        <button id="themeToggleMobile" class="px-3 py-1.5 rounded-xl border border-gray-200 dark:border-gray-700">🌙/☀ থিম</button>
+        <a href="#contact" class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-600 text-white text-center">অর্ডার দিন</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="container mx-auto px-4 py-14 md:py-20">
+    <div class="grid md:grid-cols-2 items-center gap-8">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-sky-50 text-sky-700 dark:bg-sky-900/40 dark:text-sky-200 text-xs mb-4">
+          <span>🚀 ফাস্ট ডেলিভারি</span>
+          <span>•</span>
+          <span>✅ আনলিমিটেড রিভিশন*</span>
+        </div>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">
+          হাই, আমি <span class="text-sky-600">ইসরাফিল</span> —
+          ক্রিয়েটিভ ডিজাইনার ও ভিডিও এডিটর
+        </h1>
+        <p class="mt-4 text-gray-600 dark:text-gray-300">
+          <strong>লোগো ডিজাইন</strong>, <strong>থাম্বনেইল</strong>, <strong>শর্টস ভিডিও</strong>, আর <strong>3D লোগো</strong> দিয়ে আপনার ব্র্যান্ডকে করে তুলুন আলাদা।
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="https://www.fiverr.com/" target="_blank" class="px-4 py-2.5 rounded-xl bg-black text-white hover:opacity-90">Fiverr এ অর্ডার</a>
+          <a href="https://wa.me/" target="_blank" class="px-4 py-2.5 rounded-xl border border-gray-300 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800">WhatsApp</a>
+          <a href="#portfolio" class="px-4 py-2.5 rounded-xl bg-sky-500 text-white hover:bg-sky-600">পোর্টফোলিও দেখুন</a>
+        </div>
+        <p class="text-xs mt-3 text-gray-500">*যুক্তিযুক্ত সীমার মধ্যে</p>
+      </div>
+      <div class="relative">
+        <div class="aspect-square rounded-3xl bg-gradient-to-br from-sky-500/20 via-cyan-400/20 to-fuchsia-500/20 border border-gray-100 dark:border-gray-800 shadow-inner"></div>
+        <div class="absolute -bottom-6 -right-6 bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-2xl p-4 shadow-lg max-w-[260px]">
+          <p class="text-sm">🛠 টুলস: Blender, Photoshop, Premiere Pro, Canva</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-gray-50 dark:bg-gray-800/40 py-14">
+    <div class="container mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6">সার্ভিসসমূহ</h2>
+      <div class="grid md:grid-cols-4 gap-4 md:gap-6">
+        <div class="p-5 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 shadow-sm">
+          <h3 class="font-semibold text-lg">3D লোগো ডিজাইন</h3>
+          <p class="text-sm text-gray-600 dark:text-gray-300">হাই-রেজ স্লিক 3D লুক, সোশ্যাল মিডিয়া ও ব্র্যান্ডিংয়ের জন্য।</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 shadow-sm">
+          <h3 class="font-semibold text-lg">থাম্বনেইল ডিজাইন</h3>
+          <p class="text-sm text-gray-600 dark:text-gray-300">ক্লিক-থ্রু বাড়াতে অপ্টিমাইজড ইউটিউব/ফেসবুক থাম্বনেইল।</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 shadow-sm">
+          <h3 class="font-semibold text-lg">শর্টস ভিডিও এডিট</h3>
+          <p class="text-sm text-gray-600 dark:text-gray-300">ট্রেন্ডি কাট, ক্যাপশন, বিট-সিঙ্ক — 9:16 ফরম্যাটে।</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 shadow-sm">
+          <h3 class="font-semibold text-lg">ওয়ার্ডমার্ক/মাস্কট লোগো</h3>
+          <p class="text-sm text-gray-600 dark:text-gray-300">ব্র্যান্ড আইডেন্টিটিতে ফোকাসড কাস্টম টাইপোগ্রাফি/মাস্কট।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="py-14">
+    <div class="container mx-auto px-4">
+      <div class="flex items-end justify-between mb-6">
+        <h2 class="text-2xl md:text-3xl font-bold">পোর্টফোলিও</h2>
+        <a href="#contact" class="text-sm text-sky-600 hover:underline">কাস্টম কাজের জন্য বলুন →</a>
+      </div>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+        <!-- 6 sample cards -->
+        <a class="group block rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900" href="#">
+          <img alt="Logo sample" class="w-full h-48 object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1602526432604-c74597bb2ccb?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="p-4"><p class="font-medium">3D লোগো — টেক ব্র্যান্ড</p><p class="text-xs text-gray-500">Blender + Photoshop</p></div>
+        </a>
+        <a class="group block rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900" href="#">
+          <img alt="Thumbnail" class="w-full h-48 object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="p-4"><p class="font-medium">YouTube থাম্বনেইল — Gaming</p><p class="text-xs text-gray-500">Photoshop</p></div>
+        </a>
+        <a class="group block rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900" href="#">
+          <img alt="Shorts edit" class="w-full h-48 object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="p-4"><p class="font-medium">শর্টস এডিট — টেক্সট ও মিউজিক</p><p class="text-xs text-gray-500">Premiere Pro</p></div>
+        </a>
+        <a class="group block rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900" href="#">
+          <img alt="Wordmark" class="w-full h-48 object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1557800636-894a64c1696f?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="p-4"><p class="font-medium">ওয়ার্ডমার্ক — মিনিমাল</p><p class="text-xs text-gray-500">Typography</p></div>
+        </a>
+        <a class="group block rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900" href="#">
+          <img alt="Mascot" class="w-full h-48 object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1581291519195-ef11498d1cf5?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="p-4"><p class="font-medium">মাস্কট — গেম টিম</p><p class="text-xs text-gray-500">Illustration</p></div>
+        </a>
+        <a class="group block rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900" href="#">
+          <img alt="Brand kit" class="w-full h-48 object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="p-4"><p class="font-medium">ব্র্যান্ড কিট — সোশ্যাল সেট</p><p class="text-xs text-gray-500">Canva</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="bg-gray-50 dark:bg-gray-800/40 py-14">
+    <div class="container mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6">প্রাইসিং</h2>
+      <div class="grid md:grid-cols-3 gap-4 md:gap-6">
+        <div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800">
+          <h3 class="font-semibold text-lg">বেসিক</h3>
+          <p class="text-3xl font-extrabold mt-1">$5</p>
+          <ul class="mt-3 text-sm space-y-2 text-gray-600 dark:text-gray-300">
+            <li>• 1টি ডিজাইন/30s শর্টস</li>
+            <li>• 720p ডেলিভারি</li>
+            <li>• 1 রিভিশন</li>
+          </ul>
+          <a href="#contact" class="mt-5 inline-block px-4 py-2 rounded-xl border border-gray-200 dark:border-gray-700">অর্ডার করুন</a>
+        </div>
+        <div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border-2 border-sky-400 shadow-sm">
+          <h3 class="font-semibold text-lg">স্ট্যান্ডার্ড</h3>
+          <p class="text-3xl font-extrabold mt-1">$15</p>
+          <ul class="mt-3 text-sm space-y-2 text-gray-600 dark:text-gray-300">
+            <li>• 3টি ডিজাইন/60s শর্টস</li>
+            <li>• 1080p ডেলিভারি</li>
+            <li>• 3 রিভিশন</li>
+          </ul>
+          <a href="#contact" class="mt-5 inline-block px-4 py-2 rounded-xl bg-sky-500 text-white">বেছে নিন</a>
+        </div>
+        <div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800">
+          <h3 class="font-semibold text-lg">প্রিমিয়াম</h3>
+          <p class="text-3xl font-extrabold mt-1">$30</p>
+          <ul class="mt-3 text-sm space-y-2 text-gray-600 dark:text-gray-300">
+            <li>• 5টি ডিজাইন/90s শর্টস</li>
+            <li>• 4K/সোর্স ফাইল</li>
+            <li>• আনলিমিটেড রিভিশন*</li>
+          </ul>
+          <a href="#contact" class="mt-5 inline-block px-4 py-2 rounded-xl border border-gray-200 dark:border-gray-700">কথা বলি</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / CTA -->
+  <section class="py-14">
+    <div class="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-bold">আমার সম্পর্কে</h2>
+        <p class="mt-3 text-gray-600 dark:text-gray-300">আমি <strong>Modern Warships</strong> গেম-ভিত্তিক কনটেন্ট, 9:16 ভিডিও, এবং ব্র্যান্ডিং ডিজাইনে স্পেশালাইজড। আমার ইউটিউব চ্যানেল <strong>“Durbaz yt”</strong> এবং অ্যাপ <strong>Messenger Israfil</strong>। বাংলা ভাষায় ফ্রেন্ডলি কমিউনিকেশন ও দ্রুত ডেলিভারি আমার প্লাস পয়েন্ট।</p>
+        <div class="mt-5 flex gap-3">
+          <a href="https://youtube.com" target="_blank" class="px-4 py-2 rounded-xl border border-gray-200 dark:border-gray-700">YouTube</a>
+          <a href="https://facebook.com" target="_blank" class="px-4 py-2 rounded-xl border border-gray-200 dark:border-gray-700">Facebook</a>
+          <a href="https://t.me/" target="_blank" class="px-4 py-2 rounded-xl border border-gray-200 dark:border-gray-700">Telegram</a>
+        </div>
+      </div>
+      <div class="p-6 rounded-3xl border border-gray-100 dark:border-gray-800 bg-gray-50 dark:bg-gray-800/40">
+        <h3 class="font-semibold text-lg">দ্রুত অর্ডার করতে চান?</h3>
+        <p class="text-sm text-gray-600 dark:text-gray-300 mt-1">WhatsApp/মেসেঞ্জারে ডিটেইলস পাঠান। ১ ঘণ্টার মধ্যে রিপ্লাই।</p>
+        <div class="mt-4 flex flex-wrap gap-3">
+          <a href="https://wa.me/" target="_blank" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white">WhatsApp</a>
+          <a href="https://m.me/" target="_blank" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white">Messenger</a>
+          <a href="#contact" class="px-4 py-2 rounded-xl border border-gray-200 dark:border-gray-700">ইমেইল করুন</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gray-50 dark:bg-gray-800/40 py-14">
+    <div class="container mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6">কন্টাক্ট</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <form class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800" action="mailto:hello@example.com" method="post" enctype="text/plain">
+          <div class="grid grid-cols-1 gap-4">
+            <input required name="name" placeholder="আপনার নাম" class="px-4 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-transparent" />
+            <input required type="email" name="email" placeholder="ইমেইল" class="px-4 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-transparent" />
+            <select name="service" class="px-4 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-transparent">
+              <option>3D লোগো</option>
+              <option>থাম্বনেইল</option>
+              <option>শর্টস ভিডিও</option>
+              <option>ওয়ার্ডমার্ক/মাস্কট</option>
+            </select>
+            <textarea name="message" rows="4" placeholder="প্রজেক্ট ডিটেইলস..." class="px-4 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-transparent"></textarea>
+          </div>
+          <button class="mt-4 px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-600 text-white">সাবমিট</button>
+        </form>
+        <div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800">
+          <h3 class="font-semibold text-lg">ডাইরেক্ট কন্টাক্ট</h3>
+          <ul class="mt-3 text-sm space-y-2 text-gray-700 dark:text-gray-300">
+            <li>📧 ইমেইল: <a class="text-sky-600" href="mailto:hello@example.com">hello@example.com</a></li>
+            <li>📞 ফোন: <a class="text-sky-600" href="tel:+8801XXXXXXXXX">+8801XXXXXXXXX</a></li>
+            <li>💬 WhatsApp: <a class="text-sky-600" target="_blank" href="https://wa.me/">চ্যাট শুরু করুন</a></li>
+          </ul>
+          <div class="mt-4 p-4 rounded-xl bg-gray-50 dark:bg-gray-800/60">
+            <p class="text-sm">নোট: প্রজেক্ট শুরু করতে ৫০% অ্যাডভান্স প্রয়োজন হতে পারে।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-sm">© <span id="year"></span> Israfil — All rights reserved.</p>
+      <div class="flex items-center gap-3 text-sm">
+        <a href="#" class="hover:underline">Privacy</a>
+        <a href="#" class="hover:underline">Terms</a>
+        <a href="#top" class="hover:underline">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // Theme toggle with localStorage
+    const root = document.documentElement;
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      root.classList.add('dark');
+    }
+    const toggle = () => {
+      root.classList.toggle('dark');
+      localStorage.setItem('theme', root.classList.contains('dark') ? 'dark' : 'light');
+    };
+    document.getElementById('themeToggle')?.addEventListener('click', toggle);
+    document.getElementById('themeToggleMobile')?.addEventListener('click', toggle);
+  </script>
+</body>
+</html>
